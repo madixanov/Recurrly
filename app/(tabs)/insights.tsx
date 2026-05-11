@@ -1,11 +1,14 @@
-import { View, Text } from 'react-native'
-import React from 'react'
+import { styled } from "nativewind";
+import { Text } from 'react-native';
+import { SafeAreaView as RNSafeAreView } from "react-native-safe-area-context";
+
+const SafeAreaView = styled(RNSafeAreView);
 
 const insights = () => {
   return (
-    <View>
-      <Text>insights</Text>
-    </View>
+    <SafeAreaView className="flex-1 bg-background p-5">
+      <Text>Insights</Text>
+    </SafeAreaView>
   )
 }
 
